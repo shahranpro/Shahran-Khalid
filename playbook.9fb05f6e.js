@@ -178,7 +178,7 @@
         for (var i = 0, r = new Array(e); i < e; i++) r[i] = t[i];
         return r
     }
-    a().register(JSON.parse('{"KAtDQ":"playbook.9fb05f6e.js","2j8SH":"cate1.012f66c0.png","7G9gf":"cate2.7ea52d9e.png","72luJ":"cate3.474cc3f5.png"}'));
+    a().register(JSON.parse('{"KAtDQ":"playbook.9fb05f6e.js","2j8SH":"cate1.012f66c0.webp","7G9gf":"cate2.7ea52d9e.png","72luJ":"cate3.474cc3f5.png"}'));
     var E = {
             el: document,
             name: "scroll",
